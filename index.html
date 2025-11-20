@@ -1,0 +1,503 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.1">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="fr"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;L'Écho Stratégique | Business &amp; Économie&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tailwind.config = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>theme: {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>extend: {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>fontFamily: {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>sans: ['Inter', 'sans-serif'],</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>serif: ['Merriweather', 'serif'],</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>colors: {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>brand: {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>dark: '#111827',</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>accent: '#3B82F6',<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                            </span>business: '#4F46E5', // Indigo</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>eco: '#059669',<span class="Apple-converted-space">      </span>// Emerald</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>pol: '#7C3AED',<span class="Apple-converted-space">      </span>// Violet</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Animations et Custom Scroll */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-track {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f1f1f1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-thumb {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #cbd5e1;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-thumb:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #94a3b8;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.ticker-wrap {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-left: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.ticker {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-right: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: ticker 30s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.ticker-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes ticker {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { transform: translate3d(0, 0, 0); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { transform: translate3d(-100%, 0, 0); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-hover:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-5px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.fade-in {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: fadeIn 0.5s ease-in-out;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeIn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>from { opacity: 0; transform: translateY(10px); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to { opacity: 1; transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Stylized underlines for tabs */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab-active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #111827;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab-active::after {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bottom: -8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: currentColor;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="bg-gray-50 text-gray-800 font-sans"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Top Bar: Date &amp; User --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="bg-white border-b text-xs py-2 px-4 flex justify-between items-center text-gray-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="current-date" class="font-medium uppercase tracking-wider"&gt;Mercredi, 19 Novembre 2025&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#" class="hover:text-brand-accent"&gt;S'abonner&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#" class="hover:text-brand-accent"&gt;Connexion&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Header Principal --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="bg-white border-b sticky top-0 z-50 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Logo --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-brand-dark text-white w-10 h-10 flex items-center justify-center font-serif font-bold text-xl rounded-lg"&gt;É&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="font-serif font-black text-2xl tracking-tight text-gray-900"&gt;L'ÉCHO &lt;span class="text-brand-accent font-light"&gt;STRATÉGIQUE&lt;/span&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Navigation Desktop --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;nav class="hidden md:flex gap-8 text-sm font-medium text-gray-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterNews('all')" class="tab-btn tab-active hover:text-gray-900 transition-colors" data-category="all"&gt;À la Une&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterNews('business')" class="tab-btn hover:text-brand-business transition-colors" data-category="business"&gt;Business&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterNews('economie')" class="tab-btn hover:text-brand-eco transition-colors" data-category="economie"&gt;Économie&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterNews('politique')" class="tab-btn hover:text-brand-pol transition-colors" data-category="politique"&gt;Politique&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterNews('tech')" class="tab-btn hover:text-blue-600 transition-colors" data-category="tech"&gt;Tech &amp; IA&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Mobile Menu Button --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="md:hidden text-gray-600 text-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fas fa-bars"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Ticker Bourse (Animation) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="ticker-wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="ticker"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="ticker-item"&gt;CAC 40 &lt;span class="text-green-400"&gt;▲ +1.2%&lt;/span&gt; 7,654.32&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="ticker-item"&gt;NASDAQ &lt;span class="text-green-400"&gt;▲ +2.4%&lt;/span&gt; 18,450.10&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="ticker-item"&gt;EUR/USD &lt;span class="text-red-400"&gt;▼ -0.1%&lt;/span&gt; 1.084&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="ticker-item"&gt;BITCOIN &lt;span class="text-green-400"&gt;▲ +5.8%&lt;/span&gt; $98,400&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="ticker-item"&gt;BRENT &lt;span class="text-red-400"&gt;▼ -0.5%&lt;/span&gt; $78.20&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="ticker-item"&gt;GOLD &lt;span class="text-green-400"&gt;▲ +0.3%&lt;/span&gt; $2,450.10&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Duplication pour l'effet infini --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="ticker-item"&gt;CAC 40 &lt;span class="text-green-400"&gt;▲ +1.2%&lt;/span&gt; 7,654.32&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="ticker-item"&gt;NASDAQ &lt;span class="text-green-400"&gt;▲ +2.4%&lt;/span&gt; 18,450.10&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Contenu Principal --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Section HERO (Article Principal) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="hero-section" class="mb-12 fade-in"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Injecté via JS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Section Grille d'actualités --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex justify-between items-end mb-6 border-b pb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 class="font-serif text-3xl font-bold text-gray-900" id="section-title"&gt;Le Fil Info&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-sm text-gray-500 italic"&gt;Mise à jour : Il y a 12 min&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="news-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Injecté via JS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Newsletter --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="bg-brand-dark text-white py-16 mt-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-4xl mx-auto px-4 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 class="font-serif text-3xl font-bold mb-4"&gt;L'essentiel de l'économie, chaque matin.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-gray-400 mb-8"&gt;Rejoignez 250,000 décideurs qui lisent notre briefing quotidien.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-col sm:flex-row gap-3 justify-center max-w-lg mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="email" placeholder="votre@email.com" class="px-6 py-3 rounded-full text-gray-900 w-full focus:outline-none focus:ring-2 focus:ring-brand-accent"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="bg-brand-accent hover:bg-blue-600 px-8 py-3 rounded-full font-bold transition-colors"&gt;S'inscrire&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Footer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h4 class="text-white font-bold mb-4 uppercase tracking-wider"&gt;Rubriques&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" class="hover:text-white"&gt;Marchés&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" class="hover:text-white"&gt;Entreprises&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" class="hover:text-white"&gt;Politique éco&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" class="hover:text-white"&gt;Tech &amp; Startups&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h4 class="text-white font-bold mb-4 uppercase tracking-wider"&gt;L'Écho&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" class="hover:text-white"&gt;Qui sommes-nous ?&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" class="hover:text-white"&gt;Carrières&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" class="hover:text-white"&gt;Publicité&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" class="hover:text-white"&gt;Contact&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="col-span-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center gap-3 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white text-gray-900 w-8 h-8 flex items-center justify-center font-serif font-bold rounded"&gt;É&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="font-serif font-bold text-xl text-white"&gt;L'Écho Stratégique&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-500"&gt;Une information économique rigoureuse, indépendante et analytique pour les leaders de demain. © 2025 L'Écho Stratégique.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- JAVASCRIPT LOGIC --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- DONNÉES (Simulation DB) ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const articles = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 1,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Gemini 3 Pro : Google redéfinit les règles de l'IA générative",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>summary: "Avec le lancement de son mode 'Deep Think' et une capacité de raisonnement inédite, Google reprend l'avantage sur OpenAI. Les marchés réagissent positivement avec une hausse de 4% de l'action Alphabet.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: "tech",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tag: "À LA UNE",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>author: "Sophie Martin",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: "Il y a 2h",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>featured: true</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 2,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "La BCE maintient ses taux directeurs malgré l'inflation",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>summary: "Christine Lagarde insiste sur la prudence. L'inflation en zone euro reste tenace à 2.8%, forçant la banque centrale à repousser la baisse des taux prévue pour décembre.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: "economie",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>image: "https://images.unsplash.com/photo-1611974765270-ca1258634369?q=80&amp;w=800&amp;auto=format&amp;fit=crop",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tag: "BANQUE CENTRALE",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>author: "Marc Dufresne",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: "Il y a 4h",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>featured: false</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 3,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Fusion géante dans l'énergie : TotalEnergies vise une acquisition au Texas",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>summary: "Le géant français serait en pourparlers avancés pour racheter un acteur majeur du gaz de schiste américain. Une opération estimée à 12 milliards de dollars.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: "business",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>image: "https://images.unsplash.com/photo-1519659528534-7fd733a832a0?q=80&amp;w=800&amp;auto=format&amp;fit=crop",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tag: "FUSIONS-ACQUISITIONS",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>author: "Julie Bourgeois",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: "Il y a 5h",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>featured: false</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 4,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Budget 2026 : Le gouvernement face à l'impasse de la dette",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>summary: "Les débats à l'Assemblée s'enflamment. Le ministre de l'Économie prévient que des coupes budgétaires 'douloureuses' seront nécessaires pour respecter les critères européens.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: "politique",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>image: "https://images.unsplash.com/photo-1555848962-6e79363ec58f?q=80&amp;w=800&amp;auto=format&amp;fit=crop",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tag: "ASSEMBLÉE",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>author: "Thomas Lemaire",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: "Il y a 6h",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>featured: false</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 5,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "LVMH lance une division 'Hôtellerie de l'Espace'",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>summary: "Dans un mouvement audacieux, le groupe de luxe s'associe à SpaceX pour concevoir les intérieurs des futures stations orbitales privées.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: "business",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>image: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&amp;w=800&amp;auto=format&amp;fit=crop",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tag: "LUXE &amp; ESPACE",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>author: "Amandine Roy",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: "Il y a 1h",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>featured: false</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 6,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Le Japon entre officiellement en récession technique",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>summary: "Le PIB a reculé pour le deuxième trimestre consécutif. La faiblesse du Yen et le vieillissement de la population pèsent lourdement sur la troisième économie mondiale.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: "economie",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>image: "https://images.unsplash.com/photo-1526304640152-d4619684e485?q=80&amp;w=800&amp;auto=format&amp;fit=crop",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tag: "INTERNATIONAL",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>author: "Kenji Sato",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: "Il y a 8h",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>featured: false</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 7,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Régulation IA : L'UE prépare une amende record pour Meta",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>summary: "Bruxelles accuse Meta de ne pas respecter le Digital Markets Act concernant l'utilisation des données personnelles pour l'entraînement de ses modèles IA.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: "politique",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>image: "https://images.unsplash.com/photo-1557992260-ec58e38d363c?q=80&amp;w=800&amp;auto=format&amp;fit=crop",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tag: "BRUXELLES",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>author: "Elena Rossini",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: "Il y a 30 min",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>featured: false</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 8,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Startup Nation : La French Tech lève 2Mds€ en Octobre",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>summary: "Malgré un contexte morose, l'écosystème français surperforme, tiré par les secteurs de l'IA (Mistral, H) et de la décarbonation industrielle.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: "tech",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&amp;w=800&amp;auto=format&amp;fit=crop",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tag: "STARTUPS",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>author: "Lucas Bernard",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: "Il y a 3h",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>featured: false</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- LOGIQUE D'AFFICHAGE ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function getCategoryColor(cat) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>switch(cat) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>case 'business': return 'text-brand-business';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>case 'economie': return 'text-brand-eco';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>case 'politique': return 'text-brand-pol';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>case 'tech': return 'text-blue-600';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>default: return 'text-gray-600';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function getCategoryBg(cat) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>switch(cat) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>case 'business': return 'bg-brand-business';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>case 'economie': return 'bg-brand-eco';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>case 'politique': return 'bg-brand-pol';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>case 'tech': return 'bg-blue-600';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>default: return 'bg-gray-800';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Rendu de l'article Hero (Le premier trouvé ou le featured)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderHero(article) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const heroSection = document.getElementById('hero-section');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const categoryBg = getCategoryBg(article.category);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>heroSection.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="relative h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl group cursor-pointer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;img src="${article.image}" alt="${article.title}" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent opacity-90"&gt;&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute bottom-0 left-0 p-8 md:p-12 w-full md:w-2/3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="${categoryBg} text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4 inline-block"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${article.tag || article.category}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h1 class="text-3xl md:text-5xl font-serif font-black text-white leading-tight mb-4 group-hover:text-gray-200 transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${article.title}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-300 text-lg mb-6 line-clamp-2 md:line-clamp-none font-sans font-light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${article.summary}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center text-white/80 text-sm font-medium"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="mr-4 border-r border-white/20 pr-4"&gt;${article.author}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span&gt;&lt;i class="far fa-clock mr-2"&gt;&lt;/i&gt;${article.time}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Rendu de la grille</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderGrid(items) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const grid = document.getElementById('news-grid');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid.innerHTML = '';</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if(items.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid.innerHTML = '&lt;div class="col-span-3 text-center py-10 text-gray-500"&gt;Aucun article dans cette catégorie.&lt;/div&gt;';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>items.forEach((article, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const categoryColor = getCategoryColor(article.category);</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Layout spécifique : le premier élément de la grille est plus large si on est en vue 'all'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const spanClass = (index === 0 &amp;&amp; items.length &gt; 3) ? 'md:col-span-2 md:row-span-2' : '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const imgHeight = (index === 0 &amp;&amp; items.length &gt; 3) ? 'h-64 md:h-full' : 'h-48';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const titleSize = (index === 0 &amp;&amp; items.length &gt; 3) ? 'text-2xl md:text-3xl' : 'text-xl';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const card = `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;article class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 card-hover flex flex-col ${spanClass} fade-in" style="animation-delay: ${index * 50}ms"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="relative ${imgHeight} overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img src="${article.image}" alt="${article.title}" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="absolute top-4 left-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="bg-white/90 backdrop-blur text-xs font-bold px-2 py-1 rounded text-gray-900 uppercase tracking-wider shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>${article.category}</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="p-6 flex flex-col flex-grow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex items-center justify-between mb-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="${categoryColor} text-xs font-bold uppercase tracking-widest"&gt;${article.tag || 'ACTU'}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="text-gray-400 text-xs"&gt;&lt;i class="far fa-clock"&gt;&lt;/i&gt; ${article.time}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h3 class="font-serif font-bold ${titleSize} text-gray-900 mb-3 leading-tight cursor-pointer hover:text-brand-accent transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>${article.title}</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-gray-600 text-sm leading-relaxed mb-4 flex-grow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>${article.summary}</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="pt-4 border-t border-gray-100 flex items-center justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xs font-medium text-gray-500"&gt;Par ${article.author}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;button class="text-gray-400 hover:text-brand-accent"&gt;&lt;i class="far fa-bookmark"&gt;&lt;/i&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/article&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid.innerHTML += card;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Filtrage</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function filterNews(category) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update UI Buttons</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab-btn').forEach(btn =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.classList.remove('tab-active', 'text-gray-900');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.classList.add('text-gray-500');</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Remettre la couleur active spécifique au survol si inactif</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(btn.dataset.category === category) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>btn.classList.add('tab-active');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Couleur du texte actif selon la catégorie</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if(category === 'business') btn.style.color = '#4F46E5';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>else if(category === 'economie') btn.style.color = '#059669';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>else if(category === 'politique') btn.style.color = '#7C3AED';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>else if(category === 'tech') btn.style.color = '#2563EB';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>else btn.style.color = '#111827';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>btn.style.color = ''; // Reset inline style</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Filter Logic</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let filtered;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (category === 'all') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderHero(articles.find(a =&gt; a.featured)); // Le featured par défaut</p>
+<p class="p1"><span class="Apple-converted-space">                </span>filtered = articles.filter(a =&gt; !a.featured); // Le reste dans la grille</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Si catégorie spécifique, le plus récent devient le héros de la catégorie</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const catArticles = articles.filter(a =&gt; a.category === category);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(catArticles.length &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>renderHero(catArticles[0]);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>filtered = catArticles.slice(1);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>filtered = [];</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderGrid(filtered);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update Section Title</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const titleMap = {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'all': 'Le Fil Info',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'business': 'Actualités Entreprises',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'economie': 'Macroéconomie &amp; Marchés',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'politique': 'Politique Économique',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'tech': 'Technologie &amp; Innovation'</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('section-title').innerText = titleMap[category];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Initialisation</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.addEventListener('DOMContentLoaded', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Date du jour</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const today = new Date().toLocaleDateString('fr-FR', options);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('current-date').innerText = today;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Premier rendu</p>
+<p class="p1"><span class="Apple-converted-space">            </span>filterNews('all');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
